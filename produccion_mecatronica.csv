@@ -1,0 +1,136 @@
+fecha,turno,hora_inicio,hora_fin,linea,producto,codigo_producto,operarios,tiempo_turno_min,descanso_min,tiempo_planificado_min,paradas_min,causa_principal_parada,tiempo_operativo_min,ciclo_ideal_seg,objetivo_piezas,piezas_fabricadas,piezas_buenas,piezas_retrabajo,piezas_chatarra,disponibilidad_pct,rendimiento_pct,calidad_pct,oee_pct,cumplimiento_objetivo_pct
+2026-11-02,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,41,Microparadas,409,60,450,370,354,10,6,90.89,90.46,95.68,78.67,82.22
+2026-11-02,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,65,Falta de material,385,45,600,487,469,8,10,85.56,94.87,96.3,78.17,81.17
+2026-11-02,Manana,06:00,14:00,L03,Modulo de control,CON-300,5,480,30,450,48,Fallo de sensor,402,50,540,456,446,8,2,89.33,94.53,97.81,82.59,84.44
+2026-11-02,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,42,Averia mecanica,408,60,450,357,346,6,5,90.67,87.5,96.92,76.89,79.33
+2026-11-02,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,17,Falta de material,433,45,600,559,530,16,13,96.22,96.82,94.81,88.33,93.17
+2026-11-02,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,43,Averia mecanica,407,50,540,471,443,18,10,90.44,96.44,94.06,82.04,87.22
+2026-11-02,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,66,Cambio de herramienta,384,60,450,331,324,4,3,85.33,86.2,97.89,72.0,73.56
+2026-11-02,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,54,Fallo de sensor,396,45,600,486,464,15,7,88.0,92.05,95.47,77.33,81.0
+2026-11-02,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,34,Fallo de sensor,416,50,540,465,440,16,9,92.44,93.15,94.62,81.48,86.11
+2026-11-03,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,19,Fallo de sensor,431,60,450,380,353,15,12,95.78,88.17,92.89,78.44,84.44
+2026-11-03,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,61,Averia mecanica,389,45,600,453,433,11,9,86.44,87.34,95.58,72.17,75.5
+2026-11-03,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,27,Cambio de herramienta,423,50,540,488,462,16,10,94.0,96.14,94.67,85.56,90.37
+2026-11-03,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,38,Falta de material,412,60,450,377,360,10,7,91.56,91.5,95.49,80.0,83.78
+2026-11-03,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,4,480,30,450,32,Averia mecanica,418,45,600,530,508,18,4,92.89,95.1,95.85,84.67,88.33
+2026-11-03,Tarde,14:00,22:00,L03,Modulo de control,CON-300,3,480,30,450,46,Averia mecanica,404,50,540,446,422,11,13,89.78,92.0,94.62,78.15,82.59
+2026-11-03,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,61,Ajuste de maquina,389,60,450,348,333,4,11,86.44,89.46,95.69,74.0,77.33
+2026-11-03,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,67,Fallo de sensor,383,45,600,474,453,14,7,85.11,92.82,95.57,75.5,79.0
+2026-11-03,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,40,Averia mecanica,410,50,540,432,413,15,4,91.11,87.8,95.6,76.48,80.0
+2026-11-04,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,38,Fallo de sensor,412,60,450,385,362,11,12,91.56,93.45,94.03,80.44,85.56
+2026-11-04,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,30,Falta de material,420,45,600,538,531,3,4,93.33,96.07,98.7,88.5,89.67
+2026-11-04,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,46,Ajuste de maquina,404,50,540,436,414,17,5,89.78,89.93,94.95,76.67,80.74
+2026-11-04,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,25,Ajuste de maquina,425,60,450,368,345,15,8,94.44,86.59,93.75,76.67,81.78
+2026-11-04,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,45,Averia mecanica,405,45,600,514,501,11,2,90.0,95.19,97.47,83.5,85.67
+2026-11-04,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,33,Averia mecanica,417,50,540,453,440,9,4,92.67,90.53,97.13,81.48,83.89
+2026-11-04,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,80,Cambio de herramienta,370,60,450,344,335,5,4,82.22,92.97,97.38,74.44,76.44
+2026-11-04,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,28,Cambio de herramienta,422,45,600,492,462,18,12,93.78,87.44,93.9,77.0,82.0
+2026-11-04,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,85,Fallo de sensor,365,50,540,420,398,15,7,81.11,95.89,94.76,73.7,77.78
+2026-11-05,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,71,Cambio de herramienta,379,60,450,351,333,10,8,84.22,92.61,94.87,74.0,78.0
+2026-11-05,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,72,Falta de material,378,45,600,450,428,12,10,84.0,89.29,95.11,71.33,75.0
+2026-11-05,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,23,Microparadas,427,50,540,441,424,5,12,94.89,86.07,96.15,78.52,81.67
+2026-11-05,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,16,Cambio de herramienta,434,60,450,401,383,6,12,96.44,92.4,95.51,85.11,89.11
+2026-11-05,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,41,Cambio de herramienta,409,45,600,509,488,7,14,90.89,93.34,95.87,81.33,84.83
+2026-11-05,Tarde,14:00,22:00,L03,Modulo de control,CON-300,3,480,30,450,24,Averia mecanica,426,50,540,461,454,3,4,94.67,90.18,98.48,84.07,85.37
+2026-11-05,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,75,Fallo de sensor,375,60,450,325,309,13,3,83.33,86.67,95.08,68.67,72.22
+2026-11-05,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,33,Cambio de herramienta,417,45,600,511,489,15,7,92.67,91.91,95.69,81.5,85.17
+2026-11-05,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,81,Fallo de sensor,369,50,540,411,402,5,4,82.0,92.82,97.81,74.44,76.11
+2026-11-06,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,27,Microparadas,423,60,450,398,384,12,2,94.0,94.09,96.48,85.33,88.44
+2026-11-06,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,47,Microparadas,403,45,600,507,490,3,14,89.56,94.35,96.65,81.67,84.5
+2026-11-06,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,44,Averia mecanica,406,50,540,440,424,5,11,90.22,90.31,96.36,78.52,81.48
+2026-11-06,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,29,Cambio de herramienta,421,60,450,406,387,8,11,93.56,96.44,95.32,86.0,90.22
+2026-11-06,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,17,Fallo de sensor,433,45,600,521,503,12,6,96.22,90.24,96.55,83.83,86.83
+2026-11-06,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,66,Ajuste de maquina,384,50,540,421,406,4,11,85.33,91.36,96.44,75.19,77.96
+2026-11-06,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,57,Ajuste de maquina,393,60,450,369,352,7,10,87.33,93.89,95.39,78.22,82.0
+2026-11-06,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,69,Ajuste de maquina,381,45,600,466,450,6,10,84.67,91.73,96.57,75.0,77.67
+2026-11-06,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,64,Cambio de herramienta,386,50,540,448,437,4,7,85.78,96.72,97.54,80.93,82.96
+2026-11-09,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,57,Falta de material,393,60,450,342,326,13,3,87.33,87.02,95.32,72.44,76.0
+2026-11-09,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,55,Falta de material,395,45,600,482,463,17,2,87.78,91.52,96.06,77.17,80.33
+2026-11-09,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,48,Ajuste de maquina,402,50,540,435,423,4,8,89.33,90.17,97.24,78.33,80.56
+2026-11-09,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,16,Averia mecanica,434,60,450,404,396,6,2,96.44,93.09,98.02,88.0,89.78
+2026-11-09,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,4,480,30,450,60,Ajuste de maquina,390,45,600,493,464,16,13,86.67,94.81,94.12,77.33,82.17
+2026-11-09,Tarde,14:00,22:00,L03,Modulo de control,CON-300,4,480,30,450,66,Fallo de sensor,384,50,540,416,399,10,7,85.33,90.28,95.91,73.89,77.04
+2026-11-09,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,65,Microparadas,385,60,450,334,320,5,9,85.56,86.75,95.81,71.11,74.22
+2026-11-09,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,48,Microparadas,402,45,600,496,474,17,5,89.33,92.54,95.56,79.0,82.67
+2026-11-09,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,40,Falta de material,410,50,540,472,452,12,8,91.11,95.93,95.76,83.7,87.41
+2026-11-10,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,39,Ajuste de maquina,411,60,450,397,390,5,2,91.33,96.59,98.24,86.67,88.22
+2026-11-10,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,4,480,30,450,27,Cambio de herramienta,423,45,600,539,519,7,13,94.0,95.57,96.29,86.5,89.83
+2026-11-10,Manana,06:00,14:00,L03,Modulo de control,CON-300,3,480,30,450,50,Fallo de sensor,400,50,540,416,398,12,6,88.89,86.67,95.67,73.7,77.04
+2026-11-10,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,62,Microparadas,388,60,450,353,345,5,3,86.22,90.98,97.73,76.67,78.44
+2026-11-10,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,42,Fallo de sensor,408,45,600,508,492,9,7,90.67,93.38,96.85,82.0,84.67
+2026-11-10,Tarde,14:00,22:00,L03,Modulo de control,CON-300,4,480,30,450,20,Averia mecanica,430,50,540,462,440,16,6,95.56,89.53,95.24,81.48,85.56
+2026-11-10,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,82,Microparadas,368,60,450,337,320,12,5,81.78,91.58,94.96,71.11,74.89
+2026-11-10,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,70,Falta de material,380,45,600,444,426,10,8,84.44,87.63,95.95,71.0,74.0
+2026-11-10,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,52,Falta de material,398,50,540,443,424,13,6,88.44,92.76,95.71,78.52,82.04
+2026-11-11,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,57,Falta de material,393,60,450,364,355,6,3,87.33,92.62,97.53,78.89,80.89
+2026-11-11,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,17,Cambio de herramienta,433,45,600,547,517,14,16,96.22,94.75,94.52,86.17,91.17
+2026-11-11,Manana,06:00,14:00,L03,Modulo de control,CON-300,3,480,30,450,19,Ajuste de maquina,431,50,540,477,452,17,8,95.78,92.23,94.76,83.7,88.33
+2026-11-11,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,43,Fallo de sensor,407,60,450,394,379,5,10,90.44,96.81,96.19,84.22,87.56
+2026-11-11,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,3,480,30,450,34,Fallo de sensor,416,45,600,504,488,14,2,92.44,90.87,96.83,81.33,84.0
+2026-11-11,Tarde,14:00,22:00,L03,Modulo de control,CON-300,3,480,30,450,23,Ajuste de maquina,427,50,540,485,454,16,15,94.89,94.65,93.61,84.07,89.81
+2026-11-11,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,44,Fallo de sensor,406,60,450,367,351,6,10,90.22,90.39,95.64,78.0,81.56
+2026-11-11,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,61,Ajuste de maquina,389,45,600,498,481,3,14,86.44,96.02,96.59,80.17,83.0
+2026-11-11,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,30,Falta de material,420,50,540,483,461,9,13,93.33,95.83,95.45,85.37,89.44
+2026-11-12,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,18,Falta de material,432,60,450,410,388,11,11,96.0,94.91,94.63,86.22,91.11
+2026-11-12,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,46,Falta de material,404,45,600,503,478,13,12,89.78,93.38,95.03,79.67,83.83
+2026-11-12,Manana,06:00,14:00,L03,Modulo de control,CON-300,3,480,30,450,32,Fallo de sensor,418,50,540,450,431,13,6,92.89,89.71,95.78,79.81,83.33
+2026-11-12,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,15,Averia mecanica,435,60,450,406,391,11,4,96.67,93.33,96.31,86.89,90.22
+2026-11-12,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,3,480,30,450,58,Fallo de sensor,392,45,600,470,459,4,7,87.11,89.92,97.66,76.5,78.33
+2026-11-12,Tarde,14:00,22:00,L03,Modulo de control,CON-300,3,480,30,450,17,Ajuste de maquina,433,50,540,475,448,15,12,96.22,91.42,94.32,82.96,87.96
+2026-11-12,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,27,Averia mecanica,423,60,450,374,356,11,7,94.0,88.42,95.19,79.11,83.11
+2026-11-12,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,51,Fallo de sensor,399,45,600,497,468,16,13,88.67,93.42,94.16,78.0,82.83
+2026-11-12,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,45,Fallo de sensor,405,50,540,429,413,14,2,90.0,88.27,96.27,76.48,79.44
+2026-11-13,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,53,Ajuste de maquina,397,60,450,369,352,5,12,88.22,92.95,95.39,78.22,82.0
+2026-11-13,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,60,Cambio de herramienta,390,45,600,475,454,17,4,86.67,91.35,95.58,75.67,79.17
+2026-11-13,Manana,06:00,14:00,L03,Modulo de control,CON-300,3,480,30,450,73,Cambio de herramienta,377,50,540,422,404,13,5,83.78,93.28,95.73,74.81,78.15
+2026-11-13,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,72,Ajuste de maquina,378,60,450,347,337,7,3,84.0,91.8,97.12,74.89,77.11
+2026-11-13,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,4,480,30,450,28,Falta de material,422,45,600,541,513,14,14,93.78,96.15,94.82,85.5,90.17
+2026-11-13,Tarde,14:00,22:00,L03,Modulo de control,CON-300,3,480,30,450,73,Cambio de herramienta,377,50,540,397,379,12,6,83.78,87.75,95.47,70.19,73.52
+2026-11-13,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,73,Falta de material,377,60,450,351,342,5,4,83.78,93.1,97.44,76.0,78.0
+2026-11-13,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,38,Fallo de sensor,412,45,600,532,510,12,10,91.56,96.84,95.86,85.0,88.67
+2026-11-13,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,72,Cambio de herramienta,378,50,540,435,421,9,5,84.0,95.9,96.78,77.96,80.56
+2026-11-16,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,26,Cambio de herramienta,424,60,450,389,370,12,7,94.22,91.75,95.12,82.22,86.44
+2026-11-16,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,16,Falta de material,434,45,600,558,541,3,14,96.44,96.43,96.95,90.17,93.0
+2026-11-16,Manana,06:00,14:00,L03,Modulo de control,CON-300,5,480,30,450,62,Fallo de sensor,388,50,540,438,416,17,5,86.22,94.07,94.98,77.04,81.11
+2026-11-16,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,48,Cambio de herramienta,402,60,450,385,368,7,10,89.33,95.77,95.58,81.78,85.56
+2026-11-16,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,3,480,30,450,25,Fallo de sensor,425,45,600,528,500,17,11,94.44,93.18,94.7,83.33,88.0
+2026-11-16,Tarde,14:00,22:00,L03,Modulo de control,CON-300,4,480,30,450,63,Fallo de sensor,387,50,540,432,421,5,6,86.0,93.02,97.45,77.96,80.0
+2026-11-16,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,77,Falta de material,373,60,450,329,313,7,9,82.89,88.2,95.14,69.56,73.11
+2026-11-16,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,59,Falta de material,391,45,600,460,430,16,14,86.89,88.24,93.48,71.67,76.67
+2026-11-16,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,62,Falta de material,388,50,540,441,423,5,13,86.22,94.72,95.92,78.33,81.67
+2026-11-17,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,29,Fallo de sensor,421,60,450,379,368,3,8,93.56,90.02,97.1,81.78,84.22
+2026-11-17,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,64,Microparadas,386,45,600,491,468,17,6,85.78,95.4,95.32,78.0,81.83
+2026-11-17,Manana,06:00,14:00,L03,Modulo de control,CON-300,3,480,30,450,46,Fallo de sensor,404,50,540,463,438,15,10,89.78,95.5,94.6,81.11,85.74
+2026-11-17,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,58,Averia mecanica,392,60,450,338,324,10,4,87.11,86.22,95.86,72.0,75.11
+2026-11-17,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,4,480,30,450,44,Cambio de herramienta,406,45,600,488,459,17,12,90.22,90.15,94.06,76.5,81.33
+2026-11-17,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,60,Microparadas,390,50,540,406,385,15,6,86.67,86.75,94.83,71.3,75.19
+2026-11-17,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,48,Microparadas,402,60,450,356,343,4,9,89.33,88.56,96.35,76.22,79.11
+2026-11-17,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,63,Cambio de herramienta,387,45,600,494,479,12,3,86.0,95.74,96.96,79.83,82.33
+2026-11-17,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,65,Fallo de sensor,385,50,540,404,394,4,6,85.56,87.45,97.52,72.96,74.81
+2026-11-18,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,5,480,30,450,54,Cambio de herramienta,396,60,450,368,352,6,10,88.0,92.93,95.65,78.22,81.78
+2026-11-18,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,3,480,30,450,46,Microparadas,404,45,600,492,477,13,2,89.78,91.34,96.95,79.5,82.0
+2026-11-18,Manana,06:00,14:00,L03,Modulo de control,CON-300,5,480,30,450,48,Cambio de herramienta,402,50,540,415,404,7,4,89.33,86.03,97.35,74.81,76.85
+2026-11-18,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,31,Microparadas,419,60,450,398,392,4,2,93.11,94.99,98.49,87.11,88.44
+2026-11-18,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,5,480,30,450,56,Ajuste de maquina,394,45,600,453,434,6,13,87.56,86.23,95.81,72.33,75.5
+2026-11-18,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,60,Falta de material,390,50,540,427,406,11,10,86.67,91.24,95.08,75.19,79.07
+2026-11-18,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,52,Microparadas,398,60,450,343,331,5,7,88.44,86.18,96.5,73.56,76.22
+2026-11-18,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,4,480,30,450,50,Falta de material,400,45,600,495,476,10,9,88.89,92.81,96.16,79.33,82.5
+2026-11-18,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,75,Fallo de sensor,375,50,540,387,365,10,12,83.33,86.0,94.32,67.59,71.67
+2026-11-19,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,64,Ajuste de maquina,386,60,450,370,359,8,3,85.78,95.85,97.03,79.78,82.22
+2026-11-19,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,4,480,30,450,24,Fallo de sensor,426,45,600,489,470,13,6,94.67,86.09,96.11,78.33,81.5
+2026-11-19,Manana,06:00,14:00,L03,Modulo de control,CON-300,5,480,30,450,36,Cambio de herramienta,414,50,540,439,427,10,2,92.0,88.37,97.27,79.07,81.3
+2026-11-19,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,27,Fallo de sensor,423,60,450,364,355,5,4,94.0,86.05,97.53,78.89,80.89
+2026-11-19,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,3,480,30,450,50,Averia mecanica,400,45,600,468,450,6,12,88.89,87.75,96.15,75.0,78.0
+2026-11-19,Tarde,14:00,22:00,L03,Modulo de control,CON-300,5,480,30,450,40,Averia mecanica,410,50,540,464,445,14,5,91.11,94.31,95.91,82.41,85.93
+2026-11-19,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,59,Averia mecanica,391,60,450,339,328,6,5,86.89,86.7,96.76,72.89,75.33
+2026-11-19,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,40,Fallo de sensor,410,45,600,496,479,3,14,91.11,90.73,96.57,79.83,82.67
+2026-11-19,Noche,22:00,06:00,L03,Modulo de control,CON-300,4,480,30,450,44,Cambio de herramienta,406,50,540,462,442,8,12,90.22,94.83,95.67,81.85,85.56
+2026-11-20,Manana,06:00,14:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,17,Ajuste de maquina,433,60,450,396,373,15,8,96.22,91.45,94.19,82.89,88.0
+2026-11-20,Manana,06:00,14:00,L02,Sensor industrial,SEN-200,5,480,30,450,45,Fallo de sensor,405,45,600,466,450,4,12,90.0,86.3,96.57,75.0,77.67
+2026-11-20,Manana,06:00,14:00,L03,Modulo de control,CON-300,4,480,30,450,64,Falta de material,386,50,540,435,409,16,10,85.78,93.91,94.02,75.74,80.56
+2026-11-20,Tarde,14:00,22:00,L01,Actuador electromecanico,ACT-100,3,480,30,450,33,Cambio de herramienta,417,60,450,375,353,13,9,92.67,89.93,94.13,78.44,83.33
+2026-11-20,Tarde,14:00,22:00,L02,Sensor industrial,SEN-200,4,480,30,450,39,Cambio de herramienta,411,45,600,474,463,5,6,91.33,86.5,97.68,77.17,79.0
+2026-11-20,Tarde,14:00,22:00,L03,Modulo de control,CON-300,4,480,30,450,35,Fallo de sensor,415,50,540,469,453,12,4,92.22,94.18,96.59,83.89,86.85
+2026-11-20,Noche,22:00,06:00,L01,Actuador electromecanico,ACT-100,4,480,30,450,49,Averia mecanica,401,60,450,356,341,6,9,89.11,88.78,95.79,75.78,79.11
+2026-11-20,Noche,22:00,06:00,L02,Sensor industrial,SEN-200,3,480,30,450,48,Microparadas,402,45,600,511,484,19,8,89.33,95.34,94.72,80.67,85.17
+2026-11-20,Noche,22:00,06:00,L03,Modulo de control,CON-300,3,480,30,450,65,Falta de material,385,50,540,408,387,14,7,85.56,88.31,94.85,71.67,75.56
